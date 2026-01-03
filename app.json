@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "DailyHabit",
+    "slug": "habit-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+
+    "assetBundlePatterns": ["**/*"],
+
+    "icon": "./src/assets/icon.png",
+
+    "splash": {
+      "image": "./src/assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#E8F5E9"
+    },
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.anonymous.habittracker",
+      "buildNumber": "1.0.0"
+    },
+
+    "android": {
+      "package": "com.anonymous.habittracker",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/icon.png",
+        "backgroundColor": "#2E7D32"
+      }
+    },
+
+    "plugins": ["expo-notifications"]
+  }
+}
